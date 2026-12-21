@@ -3,7 +3,7 @@
 
 package:
   name: r-gsalib
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 3da3a4b959142a0d694a843e39143bfce82a6de197c6cc92650a28ac05f3bf90
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
